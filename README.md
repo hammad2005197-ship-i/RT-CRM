@@ -21,11 +21,11 @@ RT-CRM is a C++17 multithreaded socket server simulating a High-Frequency Tradin
 
 ```bash
 g++ -std=c++17 -Iinclude src/*.cpp -o rt_crm_server -pthread
+```bash
+g++ -std=c++17 -Iinclude src/*.cpp -o rt_crm_server -pthread
 g++ -std=c++17 client/client.cpp -o rt_crm_client -pthread
-## Group Members
-
-| Name | SAP ID |
-|---|---|
-| Muhammad Tawha | 55060 |
-| Muhammad Hammad | 65316 |
 ```
+
+## Group Members
+* **Muhammad Hammad** (SAP ID: 65316)
+* **Muhammad Tawha** (SAP ID: 55060)
